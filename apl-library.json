@@ -1,0 +1,20 @@
+{
+  "name": "polib",
+  "package": "polib",
+  "version": "1.0.0",
+  "title": "مكتبة polib — مكتبة polib للغة APL للغة APL",
+  "description": "مكتبة polib للغة APL. كلمات عربية للغة APL تلف حزمة polib.",
+  "entry": "polib_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "polib"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "polib"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-polib"
+}
